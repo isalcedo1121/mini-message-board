@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@fontsource/nunito": "^5.2.6",
     "ejs": "^3.1.10",
     "express": "^5.1.0"
   },
